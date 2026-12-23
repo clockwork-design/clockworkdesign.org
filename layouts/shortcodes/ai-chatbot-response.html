@@ -2,15 +2,33 @@
 
 <div class="special-content quote">
 
+{{ if eq (lower $chatbot) "claude"}}
+<strong>
+	AI chatbot response from <a href="https://claude.ai">Claude</a>
+</strong>
+{{ end }}
+
+{{ if eq (lower $chatbot) "google search ai mode"}}
+<strong>
+	AI chatbot response from <a href="https://search.google/ways-to-search/ai-mode/">Google Search AI Mode</a>
+</strong>
+{{ end }}
+
 {{ if eq (lower $chatbot) "gemini"}}
 <strong>
-	AI chatbot response from from <a href="https://gemini.google.com/app">Gemini</a>
+	AI chatbot response from <a href="https://gemini.google.com/app">Gemini</a>
+</strong>
+{{ end }}
+
+{{ if eq (lower $chatbot) "mistral"}}
+<strong>
+	AI chatbot response from <a href="https://chat.mistral.ai/">Mistral</a>
 </strong>
 {{ end }}
 
 {{ if eq (lower $chatbot) "chatgpt"}}
 <strong>
-	AI chatbot response from from <a href="https://chatgpt.com/">ChatGPT</a>
+	AI chatbot response from <a href="https://chatgpt.com/">ChatGPT</a>
 </strong>
 {{ end }}
 
